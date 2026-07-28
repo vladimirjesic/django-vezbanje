@@ -7,3 +7,9 @@ def home(request):
 
 def about(request):
     return HttpResponse("This is my about page!")
+
+def product(request, name):
+    return HttpResponse(f"This is {name}")
+
+def user(request, userId):
+    return HttpResponse(f"User with id {userId}")
