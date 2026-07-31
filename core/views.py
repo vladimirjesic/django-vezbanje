@@ -1,4 +1,4 @@
-from django.http import HttpResponse, HttpResponseNotFound
+from django.http import HttpResponse, HttpResponseNotFound, HttpResponseNotAllowed
 from django.shortcuts import render
 products = {
         "MacBook Pro": {
@@ -48,3 +48,8 @@ def user(request, userId):
 
 def createProduct(request):
     return render(request, "createProduct.html")
+
+def saveProduct(request):
+    if request.method != "POST":
+        return HttpResponseNotAllowed("Not POST method  ")
+    return HttpResponse(f"This is a {request.method} method")

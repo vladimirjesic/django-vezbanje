@@ -17,12 +17,14 @@ Including another URLconf
 from django.contrib import admin
 from django.urls import path
 
-from core.views import home, about, product, user, createProduct
+from core.views import home, about, product, user, createProduct, saveProduct
 
 urlpatterns = [
     path('', home),
     path('about', about),
     path('product/<str:name>', product),
     path('user/<int:userId>', user),
-    path('admin/product/create', createProduct)
+    path('admin/product/create', createProduct),
+
+    path('admin/product/save', saveProduct)
 ]
