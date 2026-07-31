@@ -22,6 +22,6 @@ from core.views import home, about, product, user
 urlpatterns = [
     path('', home),
     path('about', about),
-    path('proizvod/<str:name>', product),
+    path('product/<str:name>', product),
     path('user/<int:userId>', user)
 ]
