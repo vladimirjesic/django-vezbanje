@@ -44,3 +44,7 @@ def product(request, name):
 
 def user(request, userId):
     return HttpResponse(f"User with id {userId}")
+
+
+def createProduct(request):
+    return render(request, "createProduct.html")
